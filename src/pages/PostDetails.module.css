@@ -1,0 +1,29 @@
+.postDetails {
+  border: 2px solid #cccccc;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 50px auto;
+  border-radius: 10px;
+  padding: 50px;
+  width: 900px;
+}
+
+.postDetails img {
+  width: 400px;
+  height: 400px;
+  border-radius: 10px;
+  margin-left: 20px;
+}
+
+.postDetails h3 {
+  color: #c53232;
+  margin-bottom: 10px;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 400px;
+}

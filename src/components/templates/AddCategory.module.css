@@ -1,0 +1,54 @@
+.form h3 {
+  border-bottom: 2px solid #c53232;
+  width: fit-content;
+  margin-bottom: 20px;
+  padding: 5px;
+  font-weight: bold;
+  margin-top: 50px;
+}
+
+.form label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.form input {
+  display: block;
+  margin-bottom: 10px;
+  width: 300px;
+  padding: 7px;
+  background-color: transparent;
+  border: 1px solid #cccccc;
+  color: #cccccc;
+  border-radius: 7px;
+}
+
+.form input:hover {
+  outline: none;
+  border: 2px solid #cccccc;
+}
+
+.form .createCategoryButton {
+  background-color: #c53232;
+  color: #fff;
+  padding: 7px;
+  width: 100px;
+  border: none;
+  border-radius: 7px;
+  margin-top: 10px;
+  margin-bottom: 50px;
+}
+
+.form p {
+  width: 100%;
+  background-color: #c53232;
+  color: #fff;
+  padding: 7px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.createCategoryButton:disabled {
+  opacity: 0.5;
+}

@@ -1,0 +1,19 @@
+.container h3 {
+  border-bottom: 2px solid #c53232;
+  width: fit-content;
+  margin-bottom: 20px;
+}
+
+.sidebar {
+  width: 200px;
+}
+
+.sidebar li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.sidebar p {
+  margin-right: 10px;
+}

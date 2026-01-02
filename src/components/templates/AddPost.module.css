@@ -1,0 +1,61 @@
+.form h3 {
+  border-bottom: 2px solid #c53232;
+  width: fit-content;
+  padding: 5px;
+  margin: 20px 0;
+}
+
+.form label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.form input {
+  display: block;
+  margin-bottom: 10px;
+  width: 300px;
+  padding: 7px;
+  background-color: transparent;
+  border: 1px solid #cccccc;
+  color: #cccccc;
+  border-radius: 7px;
+}
+
+.form input:hover {
+  outline: none;
+  border: 2px solid #cccccc;
+}
+
+textarea {
+  background-color: transparent;
+  color: #cccccc;
+  width: 300px;
+  border-radius: 7px;
+  height: 100px;
+  margin-bottom: 10px;
+}
+
+select {
+  background-color: transparent;
+  color: #cccccc;
+  padding: 5px;
+  margin-bottom: 10px;
+}
+
+option {
+  background-color: #232324;
+  color: #c53232;
+}
+
+.addPostButton {
+  width: 100px;
+  margin-top: 10px;
+  background-color: #c53232;
+  color: #fff;
+  padding: 7px;
+  border-radius: 7px;
+}
+
+.addPostButton:disabled {
+  opacity: 0.5;
+}

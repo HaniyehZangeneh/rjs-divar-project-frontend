@@ -1,0 +1,9 @@
+.deletePostButon {
+  background-color: #c53232;
+  border: none;
+  color: #fff;
+  width: 100px;
+  padding: 10px;
+  border-radius: 7px;
+  margin-left: 20px;
+}

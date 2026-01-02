@@ -1,0 +1,27 @@
+.posts {
+  margin-bottom: 50px;
+}
+
+.posts h3 {
+  border-bottom: 2px solid #c53232;
+  width: fit-content;
+  padding: 5px;
+  margin: 40px 0 30px;
+}
+
+.post {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  border: 2px solid #cccccc;
+  margin-bottom: 20px;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.post img {
+  width: 100px;
+  height: 100px;
+  border-radius: 10px;
+}

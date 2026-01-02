@@ -1,0 +1,22 @@
+.categories {
+  margin-top: 50px;
+}
+
+.category {
+  border: 2px solid #cccccc;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.info {
+  display: flex;
+  align-items: center;
+}
+
+.info p {
+  margin-right: 10px;
+}

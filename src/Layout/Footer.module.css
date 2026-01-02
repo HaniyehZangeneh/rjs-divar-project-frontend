@@ -1,0 +1,15 @@
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-top: 1px solid #bebebe;
+  padding: 5px;
+}
+
+.footer h4 {
+  color: #c53232;
+}
+
+.footer p {
+  margin-right: 10px;
+}
